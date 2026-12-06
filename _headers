@@ -1,0 +1,35 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(self), geolocation=(self), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rKu7El9spNVOtrNMqaRrJH7DNCY/zPUFsXA5hraRaNE=' 'sha256-IEIVUO8CfygqOFIW1M7cA/G5EwgM89JvIWQ08YV3dvk=' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co https://tile.openstreetmap.org https://cdnjs.cloudflare.com; media-src 'self' blob: https://*.supabase.co; connect-src 'self' https://zsaqqlnjawalmsdrdzkc.supabase.co wss://zsaqqlnjawalmsdrdzkc.supabase.co; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+/*.jpg
+  Cache-Control: public, max-age=604800
+/admin
+  X-Robots-Tag: noindex, nofollow
+/super-admin
+  X-Robots-Tag: noindex, nofollow
+/dashboard
+  X-Robots-Tag: noindex, nofollow
+/compte
+  X-Robots-Tag: noindex, nofollow
+/messages
+  X-Robots-Tag: noindex, nofollow
+/credits
+  X-Robots-Tag: noindex, nofollow
+/paiement
+  X-Robots-Tag: noindex, nofollow
+/agence
+  X-Robots-Tag: noindex, nofollow
+/centre-ia
+  X-Robots-Tag: noindex, nofollow
+/centre-paiements
+  X-Robots-Tag: noindex, nofollow
+/securite-2fa
+  X-Robots-Tag: noindex, nofollow
+/recu
+  X-Robots-Tag: noindex, nofollow

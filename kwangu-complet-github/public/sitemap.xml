@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{SITE}}/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/annonces</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/demandes</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/recherche-logement</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/services</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/verification</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/autour-de-moi</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/publier</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/conditions</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/confidentialite</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/droits</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/mentions-legales</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/connexion</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>{{SITE}}/inscription</loc><lastmod>2026-11-23</lastmod></url>
+</urlset>

@@ -1,0 +1,22 @@
+:root{--bg:#fff;--sky:#e8eef7;--ink:#111;--mut:#5d6470;--line:#e4e7ec;--card:#fff;--dark:#0b1730;--or:#c9a96a;--ok:#12a150;--bad:#c62828;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#101214;--sky:#16202b;--ink:#f3f4f6;--mut:#a3a9b3;--line:#262a30;--card:#181b1f;--dark:#070f20}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}.meta{color:var(--mut);font-size:14px}
+.top{background:var(--dark);color:#fff;padding:12px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}.top b{font-weight:800;letter-spacing:.3px}.top .sp{flex:1}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--sky)}
+.tabs button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;cursor:pointer}.tabs button[aria-current=true]{background:var(--dark);color:#fff;border-color:var(--dark)}
+main{padding:20px;max-width:1180px;margin:0 auto}h1{font-size:24px;margin:0 0 12px}h2{font-size:18px;margin:20px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{display:block;font-size:28px}.kpi span{color:var(--mut);font-size:13px}
+.bt{background:var(--dark);color:#fff;border:0;border-radius:10px;padding:8px 14px;cursor:pointer}.bt.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}.bt.red{background:var(--bad)}.bt.gold{background:var(--or);color:#111}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 10px;max-width:100%}textarea{width:100%;min-height:90px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600}
+.tag{display:inline-block;border-radius:999px;padding:1px 10px;font-size:12px;background:var(--sky)}.tag.bad{background:#fde7e7;color:var(--bad)}.tag.ok{background:#e3f6ea;color:#0d7a3d}
+.note{border-left:4px solid var(--or);background:var(--sky);padding:10px 12px;border-radius:8px;font-size:14px;margin:8px 0}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 16px;border-radius:10px;z-index:9}.toast.err{background:var(--bad)}
+.blk{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0}
+/* rendu CMS public */
+.pub-h{padding:14px 20px;background:var(--dark);color:#fff}.pub-h .logo{font-weight:800;text-decoration:none}.pub main,.pub .wrap{padding-top:24px;padding-bottom:40px}
+.cms-btn{display:inline-block;background:var(--dark);color:#fff;border-radius:10px;padding:10px 18px;text-decoration:none;margin:8px 0}.cms-img{max-width:100%;border-radius:12px;margin:10px 0}
+.cms-banner{background:var(--dark) center/cover;color:#fff;border-radius:16px;padding:32px 24px;margin:16px 0}.cms-faq details{border-bottom:1px solid var(--line);padding:8px 0}.cms-faq summary{cursor:pointer;font-weight:600}

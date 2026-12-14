@@ -8,4 +8,4 @@ Disallow: /messages
 Disallow: /verification-telephone
 Disallow: /reinitialisation
 
-Sitemap: https://kwangu24.netlify.app/sitemap.xml
+Sitemap: https://kwanguapartnment.netlify.app/sitemap.xml

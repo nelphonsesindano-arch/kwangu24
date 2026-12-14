@@ -1,0 +1,14 @@
+{
+  "name": "kwangu",
+  "version": "11.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "KWANGU — plateforme immobilière de Lubumbashi (site, fonctions Netlify, migrations Supabase)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/js/10-app.js",
+    "test:e2e": "node tests/e2e/smoke.mjs"
+  }
+}

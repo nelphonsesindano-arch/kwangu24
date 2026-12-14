@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /super-admin
+Disallow: /dashboard
+Disallow: /compte
+Disallow: /messages
+Disallow: /verification-telephone
+Disallow: /reinitialisation
+
+Sitemap: {{SITE}}/sitemap.xml

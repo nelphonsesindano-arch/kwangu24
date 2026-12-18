@@ -1,0 +1,15 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { can, requireUser, requirePerm } from '../netlify/functions/_lib/auth.mjs';
+import { handle, HttpError, json } from '../netlify/functions/_lib/http.mjs';
+const fakeToken = (aal) => 'x.' + Buffer.from(JSON.stringify({ aal })).toString('base64url') + '.y';
+const req = (t) => new Request('https://x/api', { headers: t ? { authorization: 'Bearer ' + t } : {} });
+const db = (row) => ({ select: async () => (row ? [row] : []) });
+test('sans jeton : refusé', async () => { await assert.rejects(() => requireUser(req(), {}), (e) => e.status === 401); });
+test('jeton invalide : refusé', async () => { await assert.rejects(() => requireUser(req('t'), { authUser: async () => null }), (e) => e.status === 401); });
+test('compte suspendu : refusé', async () => { await assert.rejects(() => requireUser(req(fakeToken('aal1')), { authUser: async () => ({ id: 'u' }), db: db({ id: 'u', role: 'admin', s: 'suspendu' }) }), (e) => e.status === 403); });
+test('le rôle vient de la base, jamais du navigateur', async () => { const u = await requireUser(req(fakeToken('aal1')), { authUser: async () => ({ id: 'u' }), db: db({ id: 'u', role: 'moderateur', s: 'actif' }) }); assert.equal(u.role, 'moderateur'); });
+test('permissions par rôle', () => { assert.ok(can('super', 'x')); assert.ok(can('finance', 'pay')); assert.ok(!can('finance', 'users')); assert.ok(!can('support', 'pay')); assert.ok(!can('locataire', 'stats')); });
+test('Super Admin sans double authentification : refusé', () => { assert.throws(() => requirePerm({ role: 'super', aal: 'aal1' }, 'pay'), (e) => e.code === 'MFA_REQUIRED'); requirePerm({ role: 'super', aal: 'aal2' }, 'pay'); });
+test('les erreurs inattendues sont masquées', async () => { const r = await handle(async () => { throw new Error('secret interne'); })(new Request('https://x')); assert.equal(r.status, 500); assert.deepEqual(await r.json(), { error: 'SERVER_ERROR' }); });
+test('les erreurs HTTP gardent leur code', async () => { const r = await handle(async () => { throw new HttpError(403, 'FORBIDDEN'); })(new Request('https://x')); assert.equal(r.status, 403); });
